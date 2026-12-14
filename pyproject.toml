@@ -1,7 +1,8 @@
 [project]
 name = "vllm-qwen2-5-coder-tool-parser"
 version = "0.1.0"
-description = "Add your description here"
+description = "vLLM tool call parser for Qwen2.5-Coder models"
+license = "Apache-2.0"
 requires-python = ">=3.13"
 dependencies = [
     "openai>=2.15.0",
